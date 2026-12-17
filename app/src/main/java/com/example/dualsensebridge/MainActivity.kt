@@ -5,6 +5,7 @@ import android.content.*
 import android.hardware.usb.*
 import android.media.projection.MediaProjectionManager
 import android.os.Bundle
+import android.app.PendingIntent
 import android.widget.*
 import android.view.ViewGroup
 
