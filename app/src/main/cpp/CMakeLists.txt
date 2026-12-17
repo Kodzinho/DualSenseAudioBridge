@@ -15,5 +15,5 @@ FetchContent_MakeAvailable(libusb)
 
 find_package(Threads REQUIRED)
 add_library(ds_bridge SHARED ds_bridge.c)
-target_link_libraries(ds_bridge PRIVATE libusb::usb-1.0 log Threads::Threads)
+target_link_libraries(ds_bridge PRIVATE usb-1.0 log Threads::Threads)
 target_compile_options(ds_bridge PRIVATE -Wall -Wextra)
